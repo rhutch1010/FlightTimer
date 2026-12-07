@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: FlightTimer
+## Notes: Shows flight durations at flight masters and remaining time while flying.
+## Author: rhutch1010
+## Version: @project-version@
+## X-Curse-Project-ID: 1857692
+## SavedVariables: FlightTimerDB
+
+Data.lua
+FlightTimer.lua
