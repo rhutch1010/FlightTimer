@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.0.1
+
+- Updated 16 Horde default flight times with exact in-game WoW: Forever measurements.
+- Added 24 newly recorded Horde routes, including the WoW: Forever hub **Rog'mar (Riverglades)** and additional Kalimdor & Eastern Kingdoms connections.
+
 ## v1.0.0
 
 - Initial release for World of Warcraft: Forever (`Interface: 16001`).
